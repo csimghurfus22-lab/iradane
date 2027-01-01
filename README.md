@@ -8,40 +8,62 @@
 
 [![Version](https://img.shields.io/github/v/release/csimghurfus22-lab/iradane?style=flat-square&label=version&color=3b82f6)](https://github.com/csimghurfus22-lab/iradane/releases/latest) ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20and%2011-3b82f6?style=flat-square) ![Free](https://img.shields.io/badge/price-free-3b82f6?style=flat-square)
 
-[**Download**](https://github.com/csimghurfus22-lab/iradane/releases/latest)&nbsp; • &nbsp;[Features](#features)&nbsp; • &nbsp;[Install](#install)&nbsp; • &nbsp;[Shortcuts](#shortcuts)&nbsp; • &nbsp;[Questions](#questions)
+[**Download**](https://github.com/csimghurfus22-lab/iradane/releases/latest)&nbsp; • &nbsp;[The glass](#the-glass)&nbsp; • &nbsp;[Features](#features)&nbsp; • &nbsp;[Install](#install)&nbsp; • &nbsp;[Shortcuts](#shortcuts)&nbsp; • &nbsp;[Questions](#questions)
 
-<img src="pictures/window.png" alt="Iradane showing a folder, with a preview of the picked photo on the right">
+<img src="pictures/glass.webp" alt="The Iradane window gliding over a colorful desktop, which bends at every glass edge">
 
 </div>
+
+## The glass
+
+Every panel, button and menu is a piece of glass with thick, rounded edges. Your own desktop shines through, and it moves along when you drag the window.
+
+<img src="pictures/edges.webp" alt="Three close-ups: the colors of the desktop curve along the glass edges">
+
+- **It bends** whatever is behind it, strongest at the edges, like a real lens
+- **It moves** like a drop of liquid: grab a glass bubble, drag it, and it stretches and settles
+- **It stays readable**: text turns light or dark with what is behind it
+
+**As clear or as frosted as you like**
+
+<img src="pictures/frost.webp" alt="The same window with clear, soft and frosted glass">
+
+Not in the mood? Pick a calm background, use your own picture, or switch to a flat look.
 
 ## Features
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="pictures/menu.png" alt="The Convert to list in the right-click menu">
+      <img src="pictures/menu.webp" alt="The Convert to list in the right-click menu">
       <h3>Convert with a right-click</h3>
       Pick a photo, song, video or table and save it in another format. It happens on your PC, and the original stays untouched.
     </td>
     <td width="50%" valign="top">
-      <img src="pictures/split.png" alt="Two folders side by side">
+      <img src="pictures/split.webp" alt="Two folders side by side">
       <h3>Split view</h3>
       Up to nine folders in one window. Drag a tab in, drag files across, and give each side its own layout.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <img src="pictures/gallery.png" alt="Photos in the gallery layout">
+      <img src="pictures/gallery.webp" alt="Photos in the gallery layout">
       <h3>Seven layouts</h3>
       List, Pictures, Compact, Tiles, Cards, Gallery and Columns. Press Space for a quick look at any file.
     </td>
     <td valign="top">
-      <img src="pictures/settings.png" alt="The settings for the glass, the colors and the sizes">
-      <h3>Real glass</h3>
-      Drawn over your own desktop. Choose how clear or frosted it is, pick your colors, or switch to a flat look.
+      <img src="pictures/settings.webp" alt="The settings for the glass, the colors and the sizes">
+      <h3>Make it yours</h3>
+      Backgrounds, accent colors, folder colors, text size, and how much glass you want.
     </td>
   </tr>
 </table>
+
+### Icons made for it
+
+<img src="pictures/icons.webp" alt="Sixteen of the glass icons: folder, pictures, music, videos, documents, downloads, home, this PC, drives, archive, code, PDF, installer, a full Recycle Bin and a 3D model">
+
+Over 50 glass icons, drawn just for Iradane. Folders come in six colors, and the Recycle Bin fills up when there is something in it.
 
 **And the everyday things**
 
@@ -56,9 +78,9 @@
 
 ### The converter
 
-<img src="pictures/convert.png" alt="Six photos in the Convert tab, ready to become WebP files">
+<img src="pictures/convert.webp" alt="Three photos on the left ready to become WebP files, three finished ones on the right">
 
-For bigger groups there is a Convert tab with previews, quality, a size limit and your own save folder.
+For bigger groups there is a Convert tab. Drop files in on the left, and the finished ones land on the right. It has previews, quality, a size limit and your own save folder.
 
 | | From | To |
 |---|---|---|
