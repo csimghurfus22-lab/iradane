@@ -1,14 +1,22 @@
 # Iradane
 
-A small, fast liquid glass file explorer for Windows 10 and 11 (64 bit).
+A fast liquid glass file explorer for Windows 10 and 11 (64 bit).
 
 **[Download the newest version](https://github.com/csimghurfus22-lab/iradane/releases/latest)**
 
-- Tabs, list and picture views, a side panel, and search in a folder or on all drives
-- Quick look with Space, rename many files at once, drag and drop
-- Copy, move, rename and delete with undo and redo
-- Light and dark glass themes, your own colors, and a see-through background that frosts your desktop
+![Iradane with a folder open](pictures/window.png)
+
+- **Converter**: right-click a picture, song, video or table and save it in another format
+- **Split view**: up to nine folders side by side, and tabs you can drag
+- **Archives**: make zip files fast, unpack zip, 7z, rar and tar
+- **Seven views**, quick look with Space, a details panel, and search in a folder or on all drives
+- **Safe changes**: undo and redo for copying, moving, renaming, converting and deleting
+- **Your look**: light and dark glass, your own colors, and a background that frosts your desktop
 - Updates itself from this page
+
+![The converter](pictures/convert.png)
+
+![Two folders side by side in the light theme](pictures/split.png)
 
 ## Installing
 
@@ -18,8 +26,10 @@ The installer isn't signed for Windows yet, so Windows may say "Windows protecte
 
 The glass needs a graphics driver with OpenGL 3.3, which every PC from about the last ten years has. On others Iradane uses a flat look.
 
-## Alpha
+## Beta
 
-This is an early version. Expect bugs, and don't try it first on files you have no backup of.
+Expect bugs, and keep a backup of files that matter.
 
 Iradane is free to use but not open source. This page holds only the installer.
+
+Sound and video are converted with [FFmpeg](https://ffmpeg.org), used unchanged under the LGPL. Its license is installed next to it.
