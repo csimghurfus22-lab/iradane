@@ -22,7 +22,7 @@ Every panel, button and menu is a piece of glass with thick, rounded edges. Your
 
 - **It bends** whatever is behind it, strongest at the edges, like a real lens
 - **It moves** like a drop of liquid: grab a glass bubble, drag it, and it stretches and settles
-- **It stays readable**: text turns light or dark with what is behind it
+- **It stays readable**: letters turn light or dark with what is behind them, the glass stays as it is
 
 **As clear or as frosted as you like**
 
@@ -31,6 +31,29 @@ Every panel, button and menu is a piece of glass with thick, rounded edges. Your
 Not in the mood? Pick a calm background, use your own picture, or switch to a flat look.
 
 ## Features
+
+### Pictures, videos and music, right inside
+
+<img src="pictures/film.webp" alt="A video playing inside the Iradane window, with a glass bar for time, volume and speed">
+
+Double click a file and it opens in the same window. No other app needed.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="pictures/song.webp" alt="A song playing in the bar at the bottom, under the list of songs">
+      <h3>Music while you browse</h3>
+      The player sits at the bottom and keeps going while you look through your folders. The next song starts by itself.
+    </td>
+    <td width="50%" valign="top">
+      <img src="pictures/picture.webp" alt="A photo opened large inside Iradane">
+      <h3>Photos up close</h3>
+      Zoom with the wheel, drag, turn, go full screen, and flip through the folder with the arrow keys.
+    </td>
+  </tr>
+</table>
+
+### And everything around it
 
 <table>
   <tr>
@@ -42,7 +65,19 @@ Not in the mood? Pick a calm background, use your own picture, or switch to a fl
     <td width="50%" valign="top">
       <img src="pictures/split.webp" alt="Two folders side by side">
       <h3>Split view</h3>
-      Up to nine folders in one window. Drag a tab in, drag files across, and give each side its own layout.
+      Up to nine folders in one tab. Drag a tab in, drag files across, and give each side its own layout.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="pictures/zip.webp" alt="A zip file opened like a folder, with its photos in a list">
+      <h3>Archives open like folders</h3>
+      Zip, jar, 7z, rar and tar. Look inside, search, open files, and drag out only what you need.
+    </td>
+    <td valign="top">
+      <img src="pictures/bar.webp" alt="One long glass bar with every action and its icon">
+      <h3>One bar for everything</h3>
+      Every action has its name and its own icon, and sits in one long bar above your files.
     </td>
   </tr>
   <tr>
@@ -68,8 +103,9 @@ Over 50 glass icons, drawn just for Iradane. Folders come in six colors, and the
 **And the everyday things**
 
 - **Undo and redo** for copying, moving, renaming, converting and deleting
-- **Archives**: make zip files, unpack zip, 7z, rar and tar
-- **Search** in a folder or on all drives, with filters for type, date and size
+- **Group by date**: Today, Yesterday, Last week. Downloads is sorted by when you downloaded things
+- **Archives**: make zip files, unpack zip, jar, 7z, rar and tar
+- **Search** in a folder, in everything below it, or on all drives, with filters for type, date and size
 - **Rename many files at once**
 - **Drag and drop** almost everywhere, also to and from other programs. Hold a file over a tab or folder to open it
 - **Tabs** that come back after a restart
@@ -123,12 +159,27 @@ After that, Iradane updates itself from this page.
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Bring back a closed tab |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Split below |
 | <kbd>F6</kbd> | Go to the next pane |
+| <kbd>Ctrl</kbd> + <kbd>D</kbd> | Duplicate |
 | <kbd>Ctrl</kbd> + <kbd>E</kbd> | Unpack an archive |
 | <kbd>Ctrl</kbd> + <kbd>I</kbd> | Details panel |
 | <kbd>Ctrl</kbd> + <kbd>H</kbd> | Hidden files |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> | Copy the path |
 | <kbd>Alt</kbd> + <kbd>←</kbd> &nbsp;/&nbsp; <kbd>→</kbd> | Back, forward |
 | <kbd>Backspace</kbd> | Up one folder |
+
+**While a picture or video is open**
+
+| Keys | What they do |
+|---|---|
+| <kbd>Space</kbd> | Pause or play a video, close a picture |
+| <kbd>←</kbd> &nbsp;/&nbsp; <kbd>→</kbd> | Next picture, or 5 seconds in a video |
+| <kbd>↑</kbd> &nbsp;/&nbsp; <kbd>↓</kbd> | Volume in a video |
+| <kbd>Page Up</kbd> &nbsp;/&nbsp; <kbd>Page Down</kbd> | Previous file, next file |
+| <kbd>F</kbd> | Full screen |
+| <kbd>M</kbd> | Mute |
+| <kbd>R</kbd> | Turn a picture |
+| <kbd>+</kbd> &nbsp;/&nbsp; <kbd>-</kbd> &nbsp;/&nbsp; <kbd>0</kbd> | Larger, smaller, fit |
+| <kbd>Esc</kbd> | Back to your files |
 
 </details>
 
@@ -163,5 +214,5 @@ No. Iradane is free to use, but the source is closed. This page holds the instal
 <div align="center">
 Iradane is in beta. Found a bug? <a href="https://github.com/csimghurfus22-lab/iradane/issues">Tell me about it</a>.
 
-<sub>Sound and video are converted with <a href="https://ffmpeg.org">FFmpeg</a>, used unchanged under the LGPL.</sub>
+<sub>Sound and video are played and converted with <a href="https://ffmpeg.org">FFmpeg</a>, used unchanged under the LGPL.</sub>
 </div>
