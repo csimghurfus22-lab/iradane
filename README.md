@@ -8,7 +8,7 @@
 
 [![Version](https://img.shields.io/github/v/release/csimghurfus22-lab/iradane?style=flat-square&label=version&color=3b82f6)](https://github.com/csimghurfus22-lab/iradane/releases/latest) ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20and%2011-3b82f6?style=flat-square) ![Free](https://img.shields.io/badge/price-free-3b82f6?style=flat-square)
 
-[**Download**](https://github.com/csimghurfus22-lab/iradane/releases/latest)&nbsp; • &nbsp;[The glass](#the-glass)&nbsp; • &nbsp;[Features](#features)&nbsp; • &nbsp;[Install](#install)&nbsp; • &nbsp;[Shortcuts](#shortcuts)&nbsp; • &nbsp;[Questions](#questions)
+[**Download**](https://github.com/csimghurfus22-lab/iradane/releases/latest)&nbsp; • &nbsp;[The glass](#the-glass)&nbsp; • &nbsp;[Themes](#four-themes-24-colors)&nbsp; • &nbsp;[Features](#features)&nbsp; • &nbsp;[Install](#install)&nbsp; • &nbsp;[Shortcuts](#shortcuts)&nbsp; • &nbsp;[Questions](#questions)
 
 <img src="pictures/glass.webp" alt="The Iradane window gliding over a colorful desktop, which bends at every glass edge">
 
@@ -28,9 +28,36 @@ Every panel, button and menu is a piece of glass with thick, rounded edges. Your
 
 <img src="pictures/frost.webp" alt="The same window with clear, soft and frosted glass">
 
-Not in the mood? Pick a calm background, use your own picture, or switch to a flat look.
+Not in the mood? Pick a calm background, use your own picture, or another theme.
+
+## Four themes, 24 colors
+
+<img src="pictures/themes.webp" alt="The same window in the four themes: Liquid glass, Plain, Gloss and Clay">
+
+Liquid glass, Plain, Gloss and Clay. Each one comes dark or light and remembers its own color.
 
 ## Features
+
+### See what takes up your space
+
+<img src="pictures/space.webp" alt="A folder drawn as colored blocks, every block as large as the space it takes up, with the biggest things listed beside it">
+
+Right-click a folder or a whole drive and pick **What takes up space**. Click to go deeper, right-click to open or delete.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="pictures/rings.webp" alt="The same folder as rings">
+      <h3>As rings</h3>
+      Every ring is one folder deeper. Click the middle to go back up.
+    </td>
+    <td width="50%" valign="top">
+      <img src="pictures/bubbles.webp" alt="The same folder as bubbles">
+      <h3>Or as bubbles</h3>
+      The bigger the bubble, the more space it takes. The picture grows while Iradane is still counting.
+    </td>
+  </tr>
+</table>
 
 ### Pictures, videos and music, right inside
 
@@ -87,9 +114,9 @@ Double click a file and it opens in the same window. No other app needed.
       List, Pictures, Compact, Tiles, Cards, Gallery and Columns. Press Space for a quick look at any file.
     </td>
     <td valign="top">
-      <img src="pictures/settings.webp" alt="The settings for the glass, the colors and the sizes">
+      <img src="pictures/settings.webp" alt="The settings with the themes, the colors and the backgrounds">
       <h3>Make it yours</h3>
-      Backgrounds, accent colors, folder colors, text size, and how much glass you want.
+      Themes, backgrounds, colors, folder colors, text size, and how much glass you want.
     </td>
   </tr>
 </table>
